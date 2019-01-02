@@ -20,4 +20,4 @@ git remote add myfork https://github.com/<user>/heavyNeutrino
 git checkout -b my-new-feature
 <multiple adds/commits/pushes>
 ```
-Go to your fork on https://github.com/<user>/heavyNeutrino and initiate the pull request
+Go to your fork on https://github.com and initiate the pull request
