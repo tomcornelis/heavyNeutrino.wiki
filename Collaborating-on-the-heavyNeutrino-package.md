@@ -5,7 +5,19 @@ source setup.sh
 ```
 If you need to alter the setup chain, modify the setup.sh script. In this way, we keep the setup instructions clean, simple and stable.
 
-# Adding your fork
+# Pushing changes directly to the master branch
+Suitable for small changes in one or a few specific files:
+```
+git add <file>
+git commit -m"<comment>"
+git push
+```
+
+# Making a pull request
+Suitable for larger developments
 ```
 git remote add myfork https://github.com/<user>/heavyNeutrino
+git checkout -b my-new-feature
+<multiple adds/commits/pushes>
 ```
+Go to your fork on https://github.com/<user>/heavyNeutrino and initiate the pull request
