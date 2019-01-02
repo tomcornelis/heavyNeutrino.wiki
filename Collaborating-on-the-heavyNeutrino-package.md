@@ -18,6 +18,8 @@ Suitable for larger developments
 ```
 git remote add myfork https://github.com/<user>/heavyNeutrino
 git checkout -b my-new-feature
-<multiple adds/commits/pushes>
+git add <file>
+git commit -m"<comment>"
+git push myfork
 ```
 Go to your fork on https://github.com and initiate the pull request
